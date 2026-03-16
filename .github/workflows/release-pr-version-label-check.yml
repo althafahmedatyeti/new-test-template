@@ -1,0 +1,3 @@
+# checks the PR body for a selected version checkbox (major/minor/patch), automatically applies the correct label, 
+# and validates that the PR has a proper version label before allowing release automation, and we uses this workflows file here.
+

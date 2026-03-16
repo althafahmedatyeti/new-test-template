@@ -1,0 +1,2 @@
+# automatically bumps the project version and publishes a release using Intuit Auto CLI 
+# when called from another workflow that here we uses from atyeti-org-workflows repo.

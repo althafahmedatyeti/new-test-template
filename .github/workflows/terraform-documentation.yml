@@ -1,0 +1,2 @@
+# Formats Terraform code and automatically generates/updates Terraform module documentation in the README file 
+# whenever a pull request is created.

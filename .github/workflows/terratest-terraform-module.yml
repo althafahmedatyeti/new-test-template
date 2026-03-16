@@ -1,0 +1,1 @@
+# Runs Terratest on a Terraform module during a PR or manual trigger to validate that the infrastructure code deploys and works correctly.
